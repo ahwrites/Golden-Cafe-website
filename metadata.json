@@ -1,0 +1,6 @@
+{
+  "name": "Golden Cafe & Biriyani House",
+  "description": "Enjoy authentic Bangla Biriyani, Thai, and Chinese cuisine at Golden Cafe & Biriyani House in Tushvandar Bazar, Kaliganj. Fresh ingredients, family-friendly dining, and unforgettable flavors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
